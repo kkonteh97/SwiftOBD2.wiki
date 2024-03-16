@@ -31,8 +31,8 @@ Enter the repository URL: https://github.com/kkonteh97/SwiftOBD2
 Select the desired dependency rule (version, branch, or commit).
 
 ## Usage
-Import and Setup:
-Import the necessary modules:
+1. Import and Setup:
+  * Import the necessary modules:
 
 ````
 import SwiftUI
@@ -40,9 +40,9 @@ import SwiftOBD2
 import Combine
 ```
 
-Create a ViewModel:
-Create a ViewModel class conforming to the ObservableObject protocol.
-Inside the ViewModel:
+2. Create a ViewModel:
+  * Create a ViewModel class conforming to the ObservableObject protocol.
+  * Inside the ViewModel:
 Define a @Published property to store collected data.
 Initialize an OBDService instance, setting the desired connection type.
 Set the ViewModel as the delegate of OBDService.
@@ -90,10 +90,5 @@ Background Updates: Explore iOS background fetch capabilities for background dat
 Contributing
 Contributions are welcome! Open issues for bug reports or feature requests. To contribute code, follow the standard fork, branch, commit, and pull request workflow.
 
-License
+## License
 SwiftOBD2 is distributed under the MIT license. See the LICENSE file for details.
-
-Additional Resources
-[GitHub Repository](https://github.com/kkonteh97/SwiftOBD2)
-[Sample App](https://github.com/kkonteh97/SwiftOBD2App)
-This wiki entry provides a basic overview of SwiftOBD2. For more detailed information and examples, refer to the README and sample app linked above.
